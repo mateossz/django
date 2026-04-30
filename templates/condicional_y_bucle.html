@@ -1,0 +1,15 @@
+<h1>condicional y bucle</h1>
+<p>holAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</p>
+
+<ul>
+    {% for dato in datos %}
+        {% if dato|divisibleby:2  %}
+        <li style='color: blue' >
+        {% else %}
+        <li style='color: red' >
+        {% endif %}
+            {{ dato }}
+        </li>
+    {% endfor %}
+</ul>
+
